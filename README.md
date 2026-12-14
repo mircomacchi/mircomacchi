@@ -1,4 +1,4 @@
-# Mirco Macchi
+# Welcome to my GitHub page!
 
 I build data pipelines and machine learning tools in Python and R, and I check whether their results make sense or are artifacts.
 
