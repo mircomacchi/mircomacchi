@@ -1,13 +1,13 @@
 # Welcome to my GitHub page!
 
-I build data pipelines and machine learning tools in Python and R, and I check whether their results make sense or are artifacts.
+I am a bionformatician and data analyst, and my job is to build data and machine learning tools in Python and R.
 
-I have a PhD in Systems Biomedicine from the University of Luxembourg (2026) and I live in Luxembourg. I am looking for a role in data science, data engineering or applied AI, in Luxembourg or remote.
+I have a PhD in Systems Biomedicine from the University of Luxembourg (2026) and I live in Luxembourg. 
 
 ## Selected work
 
 **[scfm-validity](https://github.com/mircomacchi/scfm-validity)** (Python)
-Do AI models trained on single-cell data capture biology, or errors in the data? I added known errors to a real dataset and compared three methods. The large pretrained model formed a false population of 434 cells, 70% of them simulated errors. The simplest method, PCA, avoided that mistake but made another one with a different type of error. It is a Python package with a command-line tool, a FastAPI service, tests, CI and a Docker image. Built with Claude Code.
+Do AI models trained on single-cell data capture biology, or errors in the data? I generated synthetic data and added known errors to a real dataset and compared three methods. The large pretrained model formed a false population of 434 cells, 70% of them simulated errors. The simplest method, PCA, avoided that mistake but made another one with a different type of error. It is a Python package with a command-line tool, a FastAPI service, tests, CI and a Docker image. Built using AI and manually revised.
 
 **[Multi-omics analysis of Parkinson's disease](https://gitlab.com/uniluxembourg/lcsb/bds/integrated_scatac-scrna_ppmi)** (R, Snakemake)
 The code behind my first-author paper in *Movement Disorders* (2026, [doi:10.1002/mds.70505](https://doi.org/10.1002/mds.70505)). It combines gene expression and chromatin data from single cells, and tests the findings on blood cells from a Luxembourg patient cohort.
